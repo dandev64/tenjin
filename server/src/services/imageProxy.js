@@ -6,6 +6,8 @@ const SOURCE_HEADERS = {
   mangapill: { Referer: 'https://mangapill.com/' },
   asurascans: { Referer: 'https://asurascans.com/' },
   mangahere: { Referer: 'https://www.mangahere.cc/' },
+  omoi: { Referer: 'https://www.omoi.com/' },
+  xcomic: { Referer: 'https://xcomic.me/' },
 };
 
 export async function proxyImage(req, res) {
